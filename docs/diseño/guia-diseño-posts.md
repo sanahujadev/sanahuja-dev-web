@@ -153,3 +153,39 @@ Listas personalizadas y enriquecidas estilísticamente (con viñetas corporativa
 - **Espaciados:** Usa la directiva de clase `class="my-4"`, `class="mt-6"` o `class="mb-8"` (clases de utilidades de Tailwind) en componentes como `Heading`, `Split` o `List` para separar las diferentes secciones y darles aire (whitespace).
 - **Saltos de línea y Markdown:** Dado que JSX (los componentes) y el Markdown estándar a veces entran en conflicto con el espaciado vertical, es útil (y totalmente válido) usar etiquetas HTML `<br/>` intercaladas para forzar un salto de línea en los flujos densos de texto de los posts.
 - **Jerarquía Semántica:** Recuerda mantener un único `<h1>` (este suele venir heredado del componente principal/Layout del post o de su `frontmatter`) y utilizar `<Heading as="h2">` o `<Heading as="h3">` para la estructura y secciones internas del artículo, ayudando así al SEO.
+
+---
+
+## 🏷️ Inventario de Tags (Reutilización)
+
+Para mantener un SEO limpio y evitar la fragmentación de categorías, utiliza preferentemente los tags ya existentes. Si necesitas uno nuevo, asegúrate de que no exista un sinónimo ya en uso.
+
+### 🇪🇸 Tags en Español
+- **Agricultura Digital**
+- **B2B**
+- **Comercio Local**
+- **Crecimiento de Negocio**
+- **Diseño Web**
+- **Hosting Gestionado**
+- **Polígono de Güímar**
+- **Precios Web**
+- **San Isidro**
+- **SEO Local**
+- **Seguridad**
+- **Tenerife Sur**
+- **WPO**
+
+### 🇬🇧 Tags en Inglés
+- **B2B**
+- **Business Growth**
+- **Digital Agriculture**
+- **Güímar Industrial Park**
+- **Local Business**
+- **Local SEO**
+- **Managed Hosting**
+- **San Isidro**
+- **South Tenerife**
+- **Web Design**
+- **Web Prices**
+- **WPO**
+- **Security**
