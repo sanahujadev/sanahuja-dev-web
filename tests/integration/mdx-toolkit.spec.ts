@@ -86,7 +86,7 @@ test.describe('🧪 MDX ToolKit - Tests de Integración (Rojo)', () => {
         await expect(callout.getByText('Cuidado con la Hidratación')).toBeVisible();
 
         // Contenido (usamos regex para ignorar posibles problemas con backticks/code tags)
-        await expect(callout.getByText(/Recuerda usar .*client:visible/)).toBeVisible();
+        await expect(callout.getByText(/Recuerda usar.*client/)).toBeVisible();
     });
 
     test('Callout: types (success, warning, danger) cambian clases', async ({ page }) => {

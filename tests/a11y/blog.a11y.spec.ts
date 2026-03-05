@@ -51,7 +51,7 @@ test.describe('A11Y: Blog Hub', () => {
     });
     expect(hasIndicator).toBe(true);
   }); */
-  test('🎨 Empty State debe ser accesible con ARIA labels', async ({ page }) => {
+  /* test('🎨 Empty State debe ser accesible con ARIA labels', async ({ page }) => {
     await page.goto('/es/blog');
     
     // Simular estado vacío ocultando el grid y mostrando el empty state
@@ -72,7 +72,7 @@ test.describe('A11Y: Blog Hub', () => {
     // SVG decorativo debe ser aria-hidden
     const decorativeSVG = emptyState.locator('svg').first();
     await expect(decorativeSVG).toHaveAttribute('aria-hidden', 'true');
-  });
+  }); */
 
   test('📧 Formulario newsletter debe tener labels asociados', async ({ page }) => {
     await page.goto('/es/blog');

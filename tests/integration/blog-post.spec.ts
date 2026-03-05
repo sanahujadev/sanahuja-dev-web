@@ -7,7 +7,7 @@ test.describe('🧪 Blog Post: "Soluciones Digitales vs Páginas Web" (Rojo)', (
     const expectedMetaDesc = '¿Tu web es un fantasma digital? Descubre la diferencia matemática entre una \'Web Tarjeta\' y un Ecosistema Digital que Google ama.';
 
     test.beforeEach(async ({ page }) => {
-        await page.goto(postUrl);
+        await page.goto(postUrl, { timeout: 10000 });
     });
 
     // ==================== SEO CRÍTICO ====================
