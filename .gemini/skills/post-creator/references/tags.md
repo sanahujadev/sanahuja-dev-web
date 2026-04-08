@@ -6,17 +6,21 @@ Utiliza estas etiquetas (tags) cuando crees nuevos posts para el blog. Si necesi
 *   Auditoría Web
 *   B2B
 *   Business Growth
+*   Candelaria
 *   Comercio Local
 *   Crecimiento de Negocio
 *   Diseño Web
+*   Granadilla
 *   Hosting Gestionado
 *   Ingeniería Web
 *   La Laguna
 *   Local SEO
+*   Logistica Tenerife
 *   Mantenimiento Web
 *   Marketing Digital
 *   Polígono de Güímar
 *   Precios Web
+*   Puerto Granadilla
 *   SanaIsidro
 *   San Isidro
 *   Seguridad
