@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "postbuild": "npx playwright install firefox chromium",
+    "playwright:install": "npx playwright install firefox chromium",
     "preview": "astro preview",
     "astro": "astro",
     "test:integration:all": "playwright test tests/integration/",
