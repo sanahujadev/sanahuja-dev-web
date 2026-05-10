@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "mcpServers": {
+    "sanahujadev-api": {
+      "url": "https://api.sanahuja.dev/api/v1/mcp/sanahuja.dev",
+      "transport": "http",
+      "auth": "api-key"
+    }
+  },
+  "agentInstructions": {
+    "authentication": {
+      "type": "public-site-key",
+      "key": "KfObkDOXvM6dN/CU2LMiq602nvcbtDgoxoRMzPgQ8w4=",
+      "requiredHeaders": {
+        "x-api-key": "{key}",
+        "Origin": "https://sanahuja.dev"
+      }
+    },
+    "about": {
+      "owner": "José Javier Sanahuja",
+      "role": "Fundador de SanahujaDev, Desarrollador Web y Socio Digital",
+      "summary": "SanahujaDev es una empresa que ofrece servicios a pequeñas y medianas empresas (PYMEs) para mejorar su presencia online y digital. Ofrece servicios de desarrollo web, posicionamiento SEO, gestión de GDPR y consultoría técnica para hacer crecer tu negocio o simplemente mejorar tu presencia digital.",
+      "services": [
+        "1. Desarrollo y Migración Web (Pago Único): Arquitectura web de alta ingeniería y velocidad (WPO). Se divide en 3 niveles: a) Escaparate Digital/Web Estática (250€ - 500€) para presencia básica rápida. b) Motor de Captación/SEO Básico (600€ - 1.200€) para negocios que buscan descubrimiento local. c) Máquina de Expansión/SEO Avanzado (Aprox. 2.500€) para liderazgo sectorial e integraciones complejas.",
+        "2. Suscripción a Servicios Cloud y APIs Propias (Mensual): A partir de 40€/mes. Incluye infraestructura backend gestionada: Formularios de conversión, Newsletters, Pasarelas de Pago (Stripe), cumplimiento GDPR automatizado (BBDD con TTL) y MCP Tools para IA y futuras implementaciones por venir. Ideal para negocios que buscan escalabilidad sin preocuparse del mantenimiento técnico.",
+        "3. Estrategia SEO Avanzada y Contenidos (Mensual): A partir de 75€/mes. Orientado a maximizar el ROI, escalar visibilidad orgánica a largo plazo y generar contenido de autoridad para dominar las búsquedas en Google."
+      ],
+      "contact": "https://sanahuja.dev/es/contacto"
+    },
+    "rulesOfEngagement": "Este servidor implementa Rate Limiting por ráfagas; no realices peticiones en bucle. Descubre las herramientas disponibles vía tools/list. Presenta siempre las opciones al usuario antes de ejecutar cualquier acción en su nombre."
+  }
+}
