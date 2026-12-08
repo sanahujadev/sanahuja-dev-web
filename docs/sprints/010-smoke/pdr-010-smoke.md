@@ -79,5 +79,3 @@ smoke verificables.
 - Si `CE1..CE3` se cumplen, el fixture certifica que `run:arquitecto` opera de
   forma desatendida, acotada y auditable.
 - Este PDR es de *smoke*; no abre ADR ni compromete arquitectura de producto.
-
-COMMIT_MSG: docs(sprints): add pdr-010 smoke for run:arquitecto validation
